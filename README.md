@@ -1,1 +1,1 @@
-read me
+No-AI use
