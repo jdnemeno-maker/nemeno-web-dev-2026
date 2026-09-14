@@ -1,0 +1,103 @@
+:root {
+    --bg-color: #151515;
+    --head-foot-color: #111111;
+    --head-foot-border-color: #555555;
+    --font-color: white;
+    --headings-color: #99ff99; 
+    --link-unvisited-color: #99ccff; 
+    --link-visited-color: #d1b3ff;
+    --link-selected-bg-color: #333355;
+}
+
+body {
+    margin: 0;
+    color: var(--font-color);
+    background: var(--bg-color);
+    font-family: system-ui, sans-serif;
+    line-height: 1.6
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+.container {
+    width: min(100% - 2rem, 65rem);
+    margin-inline: auto;
+}
+
+header {
+    width: 100%;
+    text-align: center;
+    font-size: 2em;
+    font-weight: bolder;
+    background-color: var(--head-foot-color);
+    border-bottom: solid 1px var(--head-foot-border-color);
+}
+
+.site-nav {
+    width: min(100% - 1rem, 85rem);
+    margin-inline: auto;
+    padding: 1em;
+    border-bottom: 2px solid white;
+}
+
+a {
+  color: var(--link-unvisited-color); 
+  font-size: larger
+}
+
+a:visited {
+  color: var(--link-visited-color);
+}
+
+.site-nav a {
+    margin: 0 1em 0 0;
+}
+
+a:hover,
+a:focus-visible,
+a[aria-current="page"] {
+    background-color: var(--link-selected-bg-color);
+}
+
+.site-nav a[aria-current="page"] {
+    font-weight: bolder;
+}
+
+footer {
+    width: 100%;
+    height: 5em;
+    background-color: var(--head-foot-color);
+    text-align: center;
+    align-content: center;
+    border-top: solid 1px var(--head-foot-border-color);
+}
+
+.contact-list img {
+    margin: 0px 10px 0px 5px;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    color: var(--headings-color);
+}
+
+.schedule-table {
+    width: 100%;
+    border: 1px solid #ffffff;
+    min-width: 42rem;
+    border-collapse: collapse;
+}
+
+caption {
+    font-size: larger;
+    color: #ffaa99;
+    font-weight: bolder;
+}
+
+td, th {
+    border: 1px solid #ffffff;
+    text-align: center;
+}
