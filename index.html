@@ -4,6 +4,7 @@
     <link rel="stylesheet" href="style.css"/>
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="main.js" defer></script>
 	<title>Portfolio</title>
 </head>
 <body>
@@ -12,6 +13,10 @@
     </header>
 
     <nav class="site-nav">
+        <button id="dark-light-swapper-button">
+            <img src="images/dark/to_light_mode.png" width="30px" height="30px" class="dark-img"/>
+            <img src="images/light/to_dark_mode.png" width="30px" height="30px" class="light-img"/>
+        </button>
         <a href="index.html" aria-current="page">Home</a>
         <a href="experience.html">Experience</a>
         <a href="contacts.html">Contacts</a>
@@ -23,18 +28,34 @@
         <section>
             <h2>About Me</h2>
             <ul>
+                <li>Graduated high school with a 4.0 GPA</li>
                 <li>Student at University of Alaska Anchorage</li>
                 <li>Majoring in Computer Science</li>
+            </ul>
+
+            <h2>Hobbies</h2>
+            <ul>
+                <li>Video Games</li>
+                <li>Programming</li>
             </ul>
         </section>
     </main>
 
     <footer>
-        Testing Footer
+        <div class="footer-links-div">
+            <a href="https://github.com/jdnemeno-maker">
+                <img src="images/dark/github.webp" width="30px" height="30px" alt="github icon" class="dark-img"/>
+                <img src="images/light/github.webp" width="30px" height="30px" alt="github icon" class="light-img"/>
+            </a>
+            <a href="mailto:jdnemeno@alaska.edu">
+                <img src="images/dark/mail.png" width="30px" height="30px" alt="github icon" class="dark-img"/>
+                <img src="images/light/mail.png" width="30px" height="30px" alt="github icon" class="light-img"/>
+            </a>
+            <a href="https://www.linkedin.com/in/james-derek-8a520643a/">
+                <img src="images/dark/linkedin.png" width="30px" height="30px" alt="linkedin icon" class="dark-img"/>
+                <img src="images/light/linkedin.png" width="30px" height="30px" alt="linkedin icon" class="light-img"/>
+            </a>
+        </div>
     </footer>
-
-    <script>
-        console.log("The webpage has loaded")
-    </script>
 </body>
 </html>

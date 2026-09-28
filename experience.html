@@ -4,6 +4,7 @@
     <link rel="stylesheet" href="style.css"/>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="main.js" defer></script>
     <title>Portfolio</title>
 </head>
 
@@ -13,6 +14,10 @@
     </header>
 
     <nav class="site-nav">
+        <button id="dark-light-swapper-button">
+            <img src="images/dark/to_light_mode.png" width="30px" height="30px" class="dark-img"/>
+            <img src="images/light/to_dark_mode.png" width="30px" height="30px" class="light-img"/>
+        </button>
         <a href="index.html">Home</a>
         <a href="experience.html" aria-current="page">Experience</a>
         <a href="contacts.html">Contacts</a>
@@ -30,25 +35,28 @@
                 </article>
             </div>
 
-            <h2>Achievements</h2>
-
+            <h2>Experiences</h2>
             
             <div class="card-grid">
                 <article class="card">
                     <h3>Django</h3>
-                    <p>Developing a social media app with Django</p>
+                    <p>Developing a social media app with Django as the backend</p>
+                </article>
+                <article class="card">
+                    <h3>React</h3>
+                    <p>Developing a social media app with React as the frontend</p>
                 </article>
                 <article class="card">
                     <h3>Godot</h3>
-                    <p>Created a game using the Godot game engine</p>
+                    <p>Created a simple bossfight game using Godot</p>
                 </article>
                 <article class="card">
-                    <h3>G-Switch 3</h3>
-                    <p>Was cracked at G-Switch 3 at high school</p>
+                    <h3>Desmos</h3>
+                    <p>Created projects using Desmos such as a maze pathfinder</p>
                 </article>
                 <article class="card">
-                    <h3>Minecraft</h3>
-                    <p>Plays minecraft when bored</p>
+                    <h3>Linux</h3>
+                    <p>Familiar with linux commands and uses linux daily</p>
                 </article>
             </div>
             
@@ -56,7 +64,20 @@
     </main>
 
     <footer>
-        Testing Footer
+        <div class="footer-links-div">
+            <a href="https://github.com/jdnemeno-maker">
+                <img src="images/dark/github.webp" width="30px" height="30px" alt="github icon" class="dark-img"/>
+                <img src="images/light/github.webp" width="30px" height="30px" alt="github icon" class="light-img"/>
+            </a>
+            <a href="mailto:jdnemeno@alaska.edu">
+                <img src="images/dark/mail.png" width="30px" height="30px" alt="github icon" class="dark-img"/>
+                <img src="images/light/mail.png" width="30px" height="30px" alt="github icon" class="light-img"/>
+            </a>
+            <a href="https://www.linkedin.com/in/james-derek-8a520643a/">
+                <img src="images/dark/linkedin.png" width="30px" height="30px" alt="linkedin icon" class="dark-img"/>
+                <img src="images/light/linkedin.png" width="30px" height="30px" alt="linkedin icon" class="light-img"/>
+            </a>
+        </div>
     </footer>
 </body>
 </html>

@@ -1,12 +1,51 @@
 :root {
+    --bg-color: #ffffff;
+    --head-foot-color: #dddddd;
+    --head-foot-border-color: #aaaaaa;
+    --nav-site-bg-color: #ccccff;
+    --font-color: black;
+    --headings-color: #22bb22;
+    --headings-2-color: #ff3333;
+    --card-bg-color: #eeeeee;
+    --card-border-color: #555555;
+    --table-border-color: #555555;
+    --link-unvisited-color: #0000FF; 
+    --link-visited-color: #551A8B;
+    --link-selected-bg-color: #00000011;
+    --button-hover-bg-color: #00000011;
+}
+
+[data-theme="dark"] {
     --bg-color: #151515;
     --head-foot-color: #111111;
     --head-foot-border-color: #555555;
+    --nav-site-bg-color: #1c1f2f;
     --font-color: white;
-    --headings-color: #99ff99; 
+    --headings-color: #99ff99;
+    --headings-2-color: #ff9999;
+    --card-bg-color: #262626;
+    --card-border-color: #cccccc;
+    --table-border-color: #cccccc;
     --link-unvisited-color: #99ccff; 
     --link-visited-color: #d1b3ff;
-    --link-selected-bg-color: #333355;
+    --link-selected-bg-color: #ffffff11;
+    --button-hover-bg-color: #ffffff11;
+}
+
+.dark-img {
+    display: none;
+}
+
+.light-img {
+    display: inline;
+}
+
+[data-theme="dark"] .dark-img {
+    display: inline;
+}
+
+[data-theme="dark"] .light-img {
+    display: none;
 }
 
 body {
@@ -47,9 +86,25 @@ header {
 
     width: 100%;
     margin-inline: auto;
-    padding: 1em;
-    background-color: #1c1f2f;
+    padding: 0.5em;
+    background-color: var(--nav-site-bg-color);
     border-bottom: 1px solid var(--head-foot-border-color);
+
+    align-content: center;
+}
+
+button {
+    cursor: pointer;
+}
+
+#dark-light-swapper-button {
+    border: none;
+    background: none;
+    margin-right: 1em;
+}
+
+#dark-light-swapper-button:hover {
+    background-color: var(--button-hover-bg-color);
 }
 
 /* 
@@ -64,7 +119,9 @@ header {
 
 a {
   color: var(--link-unvisited-color); 
-  font-size: larger
+  font-size: larger;
+  display: inline;
+  line-height: normal;
 }
 
 a:visited {
@@ -76,8 +133,7 @@ a:visited {
 }
 
 a:hover,
-a:focus-visible,
-a[aria-current="page"] {
+a:focus-visible {
     background-color: var(--link-selected-bg-color);
 }
 
@@ -93,6 +149,18 @@ footer {
     text-align: center;
     align-content: center;
     border-top: solid 1px var(--head-foot-border-color);
+}
+
+.footer-links-div {
+    width: 100%;
+    justify-content: center;
+    display: flex;
+    gap: 0.5em;
+}
+
+.footer-links-div a {
+    display: inline-block;
+    vertical-align: middle;
 }
 
 .card-grid {
@@ -111,9 +179,9 @@ footer {
 
 .card {
     width: 100%;
-    border: solid 3px #cccccc;
+    border: solid 3px var(--card-border-color);
     padding: 0px 10px;
-    background: #262626;
+    background: var(--card-bg-color);
 }
 
 .card p {
@@ -121,7 +189,7 @@ footer {
 }
 
 .card h3 {
-    color: #aaaaaa;
+    color: var(--headings-2-color);
     margin-bottom: 0;
 }
 
@@ -140,18 +208,22 @@ h1, h2, h3, h4, h5, h6 {
 .schedule-table {
     width: 100%;
     min-width: 800px;
-    border: 3px solid #cccccc;
+    border: 3px solid var(--table-border-color);
     min-width: 42rem;
     border-collapse: collapse;
 }
 
+.schedule-table th {
+    color: var(--headings-2-color);
+}
+
 caption {
     font-size: larger;
-    color: #ffaa99;
+    color: var(--headings-color);
     font-weight: bolder;
 }
 
 td, th {
-    border: 3px solid #cccccc;
+    border: 3px solid var(--table-border-color);
     text-align: center;
 }
