@@ -1,5 +1,24 @@
 This is a basic portfolio website for James Derek T Nemeno and is being used for an assignment.
 
+# Structure
+## Code
+The project contains three html files index.html, contacts.html, and experience.html each representing a page in the site.
+The style.css file is used to style each of the html files.
+The main.js file is used to manage the dark and light mode settings in the site.
+
+## Assets
+The images folder contains the image files for the site.
+The dark folder contains images for dark mode. The light folder contains images for light mode.
+Any other files outside those two folders do not depend on light or dark mode.
+
+# Usage
+You can access the site using the link below
+[Site Link](https://jdnemeno-maker.github.io/nemeno-web-dev-2026/index.html "Visit Site")
+
+# Features
+- Dark mode and light mode toggle
+- Thats pretty much it
+
 # Updates
 ## Oct 10, 2026
 ### Changes

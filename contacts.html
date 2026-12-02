@@ -174,6 +174,33 @@
                     </a>
                 </li>
             </ul>
+
+            <h2 id="contact-form-header">Contact Form</h2>
+            <p id="contact-form-info">You can send a message to my email here!</p>
+            <form id="contact-form" action="https://formspree.io/f/xbgonajj" method="POST">
+                <fieldset>
+                    <div class="contact-form-group">
+                        <label>
+                            Name:
+                            <input id="contact-form-name" name="name" type="text" placeholder="Enter your name" required />
+                        </label>
+                    </div>
+
+                    <div class="contact-form-group">
+                        <label>
+                            Email:
+                            <input id="contact-form-email" name="email" type="email" placeholder="Enter your email" required />
+                        </label>
+                    </div>
+
+                    <div class="contact-form-group">
+                        <textarea id="contact-form-message" name="message" rows="6" required placeholder="Enter a message here!"></textarea>
+                    </div>
+
+                    <button id="contact-form-submit" type="submit">Submit</button>
+                    <span id="contact-form-status"></span>
+                </fieldset>
+            </form>
         </section>
     </main>
 

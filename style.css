@@ -6,6 +6,8 @@
     --font-color: black;
     --headings-color: #22bb22;
     --headings-2-color: #ff3333;
+    --success-color: #22bb22;
+    --error-color: #ff3333;
     --card-bg-color: #eeeeee;
     --card-border-color: #555555;
     --table-border-color: #555555;
@@ -23,6 +25,8 @@
     --font-color: white;
     --headings-color: #99ff99;
     --headings-2-color: #ff9999;
+    --success-color: #99ff99;
+    --error-color: #ff9999;
     --card-bg-color: #262626;
     --card-border-color: #cccccc;
     --table-border-color: #cccccc;
@@ -193,17 +197,22 @@ footer {
 .card {
     width: 100%;
     border: solid 3px var(--card-border-color);
-    padding: 0px 10px;
+    padding: 10px 20px;
     background: var(--card-bg-color);
 }
 
 .card p {
-    margin-top: 0;
+    margin: 0;
 }
 
 .card h3 {
     color: var(--headings-2-color);
-    margin-bottom: 0;
+    margin: 0;
+}
+
+.card a {
+    margin: 0;
+    font-size: small;
 }
 
 .contact-list img {
@@ -239,4 +248,58 @@ caption {
 td, th {
     border: 3px solid var(--table-border-color);
     text-align: center;
+}
+
+#contact-form {
+    display: flex;
+    flex-direction: column;
+}
+
+#contact-form-header {
+    margin-bottom: 2px;
+}
+
+#contact-form-info {
+    margin: 3px;
+    padding: 0;
+}
+
+#contact-form fieldset {
+    padding: 16px;
+}
+
+#contact-form label {
+    margin: 8px 0;
+}
+
+#contact-form input {
+    padding: 4px;
+}
+
+#contact-form-message {
+    resize: vertical;
+    width: 100%
+}
+
+#contact-form-submit {
+    width: 100px;
+    padding: 8px;
+    font-weight: bold;
+}
+
+#contact-form-status {
+    margin-left: 10px;
+    font-weight: bold;
+}
+
+#contact-form-status.error {
+    color: var(--error-color);
+}
+
+#contact-form-status.success {
+    color: var(--success-color);
+}
+
+.contact-form-group {
+    margin: 8px 0;
 }

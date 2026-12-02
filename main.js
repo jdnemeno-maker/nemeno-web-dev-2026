@@ -26,3 +26,42 @@ dark_light_swapper_button.addEventListener("click", () => {
         set_dark()
     }
 })
+
+const form = document.getElementById('contact-form');
+const statusText = document.getElementById('contact-form-status');
+
+form.addEventListener("submit", async (event) => {
+    statusText.classList.remove("error")
+    statusText.classList.remove("success")
+    event.preventDefault();
+    const data = new FormData(event.target);
+
+    try {
+        statusText.textContent = "Submitting...";
+        const response = await fetch(event.target.action, {
+            method: form.method,
+            body: data,
+            headers: {
+                "Accept": "application/json"
+            }
+        });
+        
+        if (response.ok) {
+            statusText.textContent = "Message successful!";
+            statusText.classList.add("success")
+            form.reset();
+        } else {
+            const errorData = await response.json();
+            if (Object.hasOwn(errorData, "errors")) {
+                statusText.textContent = errorData.errors.map(err => err.message).join(", ");
+            } else {
+                statusText.textContent = "There was a problem submitting your form.";
+            }
+
+            statusText.classList.add("error")
+        }
+    } catch (error) {
+        statusText.textContent = "Network error. Please check your connection and try again.";
+        statusText.classList.add("error")
+    }
+});
