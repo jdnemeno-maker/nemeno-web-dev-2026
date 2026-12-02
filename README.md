@@ -12,12 +12,12 @@ The dark folder contains images for dark mode. The light folder contains images 
 Any other files outside those two folders do not depend on light or dark mode.
 
 # Usage
-You can access the site using the link below
+You can access the site using the link
 [Site Link](https://jdnemeno-maker.github.io/nemeno-web-dev-2026/index.html "Visit Site")
 
 # Features
 - Dark mode and light mode toggle
-- Thats pretty much it
+- Contact form to send an email to my account
 
 # Updates
 ## Oct 10, 2026
@@ -29,3 +29,12 @@ You can access the site using the link below
 
 ### AI Usage
 - Used AI to check if code matched ARIA standards
+
+## Dec 1, 2026
+### Changes
+- Minor text content adjustments
+- Added projects to experiences page
+- Added contact form to contacts page
+
+### AI Usage
+- Used AI to help set up the contact form javascript code
